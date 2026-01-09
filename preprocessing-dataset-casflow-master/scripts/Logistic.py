@@ -9,7 +9,7 @@ t_data = data['t'].values.astype(float)
 C_data = data['C'].values.astype(float)
 
 # === 2. Logistic ODE definition ===
-# dC/dt = r * C * (1 - C/K)
+dC/dt = r * C * (1 - C/K)
 def logistic_ode(C, t, r, K):
     return r * C * (1 - C / K)
 
